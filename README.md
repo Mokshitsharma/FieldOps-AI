@@ -9,6 +9,12 @@
 
 </div>
 
+## Problem statement
+
+A field team of about 20 people (drivers, onboarding staff, sales) was managed through WhatsApp and
+spreadsheets: attendance was self-reported, onboarding forms got lost, and nobody could see who did what or
+pay fairly by performance.
+
 ## ✨ Highlights
 
 - Flutter mobile app for field staff: GPS attendance, driver and retailer onboarding, call logging, payments
@@ -36,6 +42,18 @@ cd admin-dashboard && npm install && npm run dev    # dashboard
 cd mobile-app && flutter pub get && flutter run     # app
 ```
 
+## Tech stack
+
+TypeScript, Node.js, Express, Sequelize, MariaDB, Socket.io, JWT, Next.js, Tailwind CSS, Flutter (Dart).
+
+## Limitations and future work
+
+- Built for one company's workflow; making it multi-tenant would need organisation-level settings.
+- GPS tracking depends on the Android foreground service; iOS is not supported yet.
+
+
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
